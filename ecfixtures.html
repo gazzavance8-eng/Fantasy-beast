@@ -1,475 +1,535 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fixtures - Fantasy Beast</title>
-    <link rel="stylesheet" href="style.css">
-    <style>
-        /* Inline page-specific styling for side-by-side layout */
-        .matchday-row {
-            display: flex;
-            gap: 20px;
-            margin-bottom: 40px;
-        }
-        .matchday-col {
-            flex: 1;
-        }
-        .matchday-col table {
-            width: 100%;
-        }
-        .matchday-col h3 {
-            text-align: center;
-            background: #004080;
-            color: white;
-            padding: 8px;
-            border-radius: 5px 5px 0 0;
-            margin: 0;
-        }
-
-/* General Page Styles */ 
-body { 
-  font-family: Arial, sans-serif; 
-  margin: 0; 
-  background: #e6f0ff; 
-  color: #1a1a1a; 
-  overflow-x: hidden; 
-} 
-
-/* Header with background */
-    header {
-      background: linear-gradient(rgba(0, 31, 63, 0.8), rgba(0, 64, 128, 0.8)),
-      color: white;
-      text-align: center;
-      padding: 30px 15px;
-      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2); 
-} 
-
-/* Header Title */ 
-header h1 { 
-  margin: 0; 
-  font-size: 1.8em; 
-} 
-
-/* Navigation */ 
-nav { 
-  margin-top: 10px; 
-  display: flex; 
-  flex-wrap: wrap; 
-  justify-content: center; 
-  gap: 10px; 
-} 
-
-nav a { 
-  color: #ffcc00; 
-  text-decoration: none; 
-  font-weight: bold; 
-  transition: color 0.3s; 
-  font-size: 1em; 
-} 
-
-nav a:hover { 
-  color: #ffffff; 
-} 
-
-/* Main Content */ 
-main { 
-  padding: 120px 20px 20px; /* space below fixed header */ 
-} 
-
-/* Table container for horizontal scroll */ 
-.table-container { 
-  width: 100%; 
-  overflow-x: auto; 
-  margin-bottom: 30px; 
-  -webkit-overflow-scrolling: touch; /* smooth scrolling on iOS */ 
-} 
-
-/* Tables */ 
-table { 
-  min-width: 600px; /* ensures scroll appears on small screens */ 
-  border-collapse: collapse; 
-  background: #ffffff; 
-  border-radius: 8px; 
-  overflow: hidden; 
-  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1); 
-  width: 100%; 
-} 
-
-table thead { 
-  background: #004080; 
-  color: white; 
-} 
-
-th, td { 
-  padding: 12px 15px; 
-  text-align: center; 
-  white-space: nowrap; /* keeps columns from wrapping */ 
-} 
-
-/* Alternate row shading */ 
-tbody tr:nth-child(even) { 
-  background: #d6e9ff; 
-} 
-
-tbody tr:hover { 
-  background: #b3d1ff; 
-} 
-
-/* Footer */ 
-footer { 
-  background: #001f3f; 
-  color: white; 
-  text-align: center; 
-  padding: 12px; 
-  font-size: 14px; 
-  margin-top: 30px; 
-} 
-
-/* -------------------- Responsive Design -------------------- */ 
-@media (max-width: 768px) { 
-  header { 
-    padding: 10px 12px; 
-  } 
-
-  header h1 { 
-    font-size: 1.6em; 
-  } 
-
-  nav { 
-    gap: 5px; 
-  } 
-
-  nav a { 
-    font-size: 1.2em; 
-    padding: 4px 6px; 
-  } 
-
-  main { 
-    padding-top: 100px; 
-  } 
-} 
-
-@media (max-width: 480px) { 
-  header { 
-    padding: 8px 10px; 
-  } 
-
-  header h1 { 
-    font-size: 1.3em; 
-  } 
-
-  nav a { 
-    font-size: 1.0em; 
-    padding: 3px 5px; 
-  } 
-
-  main { 
-    padding-top: 85px; 
-  } 
-} 
-
-    </style>
-</head>
-<body>
-    <header>
-
-        <h1>Europa Conference Fixtures</h1><br>
-
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="tables.html">Tables</a>
-            <a href="clfixtures.html">CL Fixtures</a>
-            <a href="ecfixtures.html">EC Fixtures</a>
-            <a href="Knockout Rounds.html">Knockout Rounds</a>
-            <a href="wall-of-shame.html">Wall of Shame</a>
-        </nav>
-    </header>
-
-    <main>
-        
-
-        <section>
-            <br>
-            
-                    <h3>Beast Europa Conference – Matchday 1 (GW22)</h3>
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>Fixture</th>
-                                <th>Result</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr><td>The Highs and Dalots vs Ha Cunha Mateta</td><td>43-55</td></tr>
-                            <tr><td>Wildcard Wangers vs PieHard2 Pie Harder</td><td>37-44</td></tr>
-                            <tr><td>Bickey Shuffle vs Under my Cucurella</td><td>28-25</td></tr>
-                            <tr><td>Interer Slot vs Jossy's Giants</td><td>37-29</td></tr>
-                            <tr><td>Rest Week - Viva Ridzaldo (32) & I'm a Baleba (47) </td>
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-                    <h3>Beast Europa Conference – Matchday 2 (GW23)</h3>
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>Fixture</th>
-                                <th>Result</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr><td>Viva Ridzaldo vs The Highs and Dalots</td><td>37-40</td></tr>
-                            <tr><td>Ha Cunha Mateta vs Wildcard Wangers</td><td>18-55</td></tr>
-                            <tr><td>I'm a Baleba vs Bickey Shuffle</td><td>39-36</td></tr>
-                            <tr><td>Under my Cucurella vs Interer Slot</td><td>43-35</td></tr>
-                            <tr><td>Rest Week - PieHard2 Pie Harder (40) & Jossy's Giants (38)</td>
-                            
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-  
-                         <h3>Beast Europa Conference – Matchday 3 (GW24)</h3>
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>Fixture</th>
-                                <th>Result</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr><td>Ha Cunha Mateta vs Viva Ridzaldo</td><td>56-68</td></tr>
-                            <tr><td>The Highs and Dalots vs PieHard2 Pie Harder</td><td>46-52</td></tr>
-                            <tr><td>Under my Cucurella vs I'm a Baleba</td><td>81-59</td></tr>
-                            <tr><td>Bickey Shuffle vs Jossy's Giants</td><td>65-76</td></tr>
-                            <tr><td>Rest Week - Wildcard Wangers (52) & Interer Slot (48)</td>
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-                    <h3>Beast Europa Conference – Matchday 4 (GW25)</h3>
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>Fixture</th>
-                                <th>Result</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr><td>Viva Ridzaldo vs PieHard2 Pie Harder</td><td>66-48</td></tr>
-                            <tr><td>Wildcard Wangers vs The Highs and Dalots</td><td>62-83</td></tr>
-                            <tr><td>I'm a Baleba vs Jossy's Giants</td><td>55-54</td></tr>
-                            <tr><td>Interer Slot vs Bickey Shuffle</td><td>52-65</td></tr>
-                            <tr><td>Rest Week - Ha Cunha Mateta (93) & Under my Cucurella (74)</td>
-                            
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-                           <h3>Beast Europa Conference – Matchday 5 (GW26)</h3>
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>Fixture</th>
-                                <th>Result</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr><td>Ha Cunha Mateta vs PieHard2 Pie Harder</td><td>109-62</td></tr>
-                            <tr><td>Wildcard Wangers vs Viva Ridzaldo</td><td>72-39</td></tr>
-                            <tr><td>Under my Cucurella vs Jossy's Giants</td><td>54-62</td></tr>
-                            <tr><td>Interer Slot vs I'm a Baleba</td><td>65-54</td></tr>
-                            <tr><td>Rest Week - The Highs and Dalots (72) & Bickey Shuffle (75)</td>
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-                   <h3>Beast Europa Conference – Matchday 6 (GW27)</h3>
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>Fixture</th>
-                                <th>Result</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr><td>The Highs and Dalots vs Ha Cunha Mateta</td><td>48-46</td></tr>
-                            <tr><td>Wildcard Wangers vs PieHard2 Pie Harder</td><td>44-38</td></tr>
-                            <tr><td>Bickey Shuffle vs Under my Cucurella</td><td>45-35</td></tr>
-                            <tr><td>Interer Slot vs Jossy's Giants</td><td>38-39</td></tr>
-                            <tr><td>Rest Week - Viva Ridzaldo (36) & I'm a Baleba (42) </td>
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-                    <h3>Beast Europa Conference – Matchday 7 (GW28)</h3>
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>Fixture</th>
-                                <th>Result</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr><td>Viva Ridzaldo vs The Highs and Dalots</td><td>55-51</td></tr>
-                            <tr><td>Ha Cunha Mateta vs Wildcard Wangers</td><td>64-68</td></tr>
-                            <tr><td>I'm a Baleba vs Bickey Shuffle</td><td>33-49</td></tr>
-                            <tr><td>Under my Cucurella vs Interer Slot</td><td>50-77</td></tr>
-                            <tr><td>Rest Week - PieHard2 Pie Harder (55) & Jossy's Giants (59)</td>
-                            
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-  
-                         <h3>Beast Europa Conference – Matchday 8 (GW29)</h3>
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>Fixture</th>
-                                <th>Result</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr><td>Ha Cunha Mateta vs Viva Ridzaldo</td><td>58-39</td></tr>
-                            <tr><td>The Highs and Dalots vs PieHard2 Pie Harder</td><td>48-46</td></tr>
-                            <tr><td>Under my Cucurella vs I'm a Baleba</td><td>74-41</td></tr>
-                            <tr><td>Bickey Shuffle vs Jossy's Giants</td><td>53-46</td></tr>
-                            <tr><td>Rest Week - Wildcard Wangers (77) & Interer Slot (37)</td>
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-                    <h3>Beast Europa Conference – Matchday 9 (GW30)</h3>
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>Fixture</th>
-                                <th>Result</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr><td>Viva Ridzaldo vs PieHard2 Pie Harder</td><td>32-42</td></tr>
-                            <tr><td>Wildcard Wangers vs The Highs and Dalots</td><td>46-43</td></tr>
-                            <tr><td>I'm a Baleba vs Jossy's Giants</td><td>23-27</td></tr>
-                            <tr><td>Interer Slot vs Bickey Shuffle</td><td>41-42</td></tr>
-                            <tr><td>Rest Week - Ha Cunha Mateta (50) & Under my Cucurella (61)</td>
-                            
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-                           <h3>Beast Europa Conference – Matchday 10 (GW31)</h3>
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>Fixture</th>
-                                <th>Result</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr><td>Ha Cunha Mateta vs PieHard2 Pie Harder</td><td>58-39</td></tr>
-                            <tr><td>Wildcard Wangers vs Viva Ridzaldo</td><td>43-43</td></tr>
-                            <tr><td>Under my Cucurella vs Jossy's Giants</td><td>40-22</td></tr>
-                            <tr><td>Interer Slot vs I'm a Baleba</td><td>44-13</td></tr>
-                            <tr><td>Rest Week - The Highs and Dalots (47) & Bickey Shuffle (38)</td>
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-  
-
-        </section>
-    </main>
-
-    <footer>
-        <p>&copy; 2025 Fantasy Beast League</p>
-    </footer>
-</body>
-</html>
-
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EC Fixtures - Fantasy Beast</title>
+<link rel="stylesheet" href="style.css">
 
 <style>
 body {
     font-family: Arial, sans-serif;
     margin: 0;
-    background: #e6f0ff; /* light blue background */
+    background: #e6f0ff;
     color: #1a1a1a;
+    overflow-x: hidden;
 }
 
-/* Header */
 header {
-    background: linear-gradient(rgba(0, 31, 63, 0.8), rgba(0, 64, 128, 0.8)); /* navy to deep blue */
+    background: linear-gradient(
+        rgba(0,31,63,0.9),
+        rgba(0,64,128,0.9)
+    );
     color: white;
-    padding: 15px 20px;
-    box-shadow: 0 4px 6px rgba(0,0,0,0.2); }
+    text-align: center;
+    padding: 25px 15px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
 
 header h1 {
     margin: 0;
+    font-size: 1.8em;
 }
 
-/* Navigation Links */
+nav {
+    margin-top: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
 nav a {
-    color: #ffcc00; /* gold accent for contrast */
-    margin: 0 10px;
+    color: #ffcc00;
     text-decoration: none;
     font-weight: bold;
-    transition: color 0.3s;
 }
 
 nav a:hover {
-    color: #ffffff;
+    color: white;
 }
 
-/* Main Content */
 main {
-    padding: 20px;
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 20px;
 }
 
-/* Tables */
+.intro {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.intro h2 {
+    color: #004080;
+}
+
+.matchday {
+    margin-bottom: 35px;
+}
+
+.matchday h3 {
+    background: #004080;
+    color: white;
+    padding: 12px;
+    text-align: center;
+    border-radius: 6px 6px 0 0;
+    margin: 0;
+    font-size: 1.1em;
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
 table {
     width: 100%;
     border-collapse: collapse;
-    margin-bottom: 30px;
-    background: #ffffff;
-    border-radius: 8px;
-    overflow: hidden;
-    box-shadow: 0 3px 6px rgba(0,0,0,0.1); }
-
-table thead {
-    background: #004080; /* deep blue header */
-    color: white;
+    background: white;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
 }
 
-table, th, td {
-    border: none; /* cleaner look */
+thead {
+    background: #003366;
+    color: white;
 }
 
 th, td {
-    padding: 12px 15px;
+    padding: 13px 15px;
     text-align: center;
+    border-bottom: 1px solid #ddd;
 }
 
-/* Alternate row shading */
+th:first-child,
+td:first-child {
+    width: 75%;
+}
+
+th:last-child,
+td:last-child {
+    width: 25%;
+}
+
 tbody tr:nth-child(even) {
-    background: #d6e9ff; /* soft blue */ }
+    background: #d6e9ff;
+}
 
 tbody tr:hover {
-    background: #b3d1ff; /* highlight row */ }
+    background: #b3d1ff;
+}
 
-/* Footer */
+.bye-row {
+    background: #fff2cc !important;
+    font-weight: bold;
+    color: #664d00;
+}
+
+.pending {
+    color: #666;
+    font-style: italic;
+}
+
 footer {
-    background: #001f3f; /* navy */
+    background: #001f3f;
     color: white;
     text-align: center;
-    padding: 12px;
+    padding: 15px;
     font-size: 14px;
     margin-top: 30px;
 }
-<style> 
+
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.5em;
+    }
+
+    nav {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 0.9em;
+    }
+
+    main {
+        padding: 20px 10px;
+    }
+
+    th, td {
+        padding: 10px 6px;
+        font-size: 0.85em;
+    }
+
+    .matchday h3 {
+        font-size: 1em;
+    }
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 1.3em;
+    }
+
+    nav a {
+        font-size: 0.85em;
+    }
+
+    th, td {
+        font-size: 0.78em;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Europa Conference Fixtures</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="tables.html">Tables</a>
+        <a href="clfixtures.html">CL Fixtures</a>
+        <a href="ecfixtures.html">EC Fixtures</a>
+        <a href="Knockout Rounds.html">Knockout Rounds</a>
+        <a href="hall-of-fame.html">Hall of Fame</a>
+        <a href="wall-of-shame.html">Wall of Shame</a>
+    </nav>
+</header>
+
+<main>
+
+<div class="intro">
+    <h2>Beast Europa Conference</h2>
+    <p>League Stage Fixtures | GW26 - GW34</p>
+</div>
+
+<div id="fixtures-container"></div>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Fantasy Beast League</p>
+</footer>
+
+<script>
+
+/*
+    FANTASY BEAST EUROPA CONFERENCE
+
+    To enter a match result:
+    Replace null with "65-48"
+
+    To enter rest-week points:
+    Replace byePoints: null with byePoints: 65
+
+    Rest-week points count towards Total Points.
+    They do not count as wins, draws or losses.
+
+    Replace Team 10 etc. with actual team names
+    when confirmed.
+*/
+
+const fixtures = [
+
+    // MATCHDAY 1 - GW26
+    {
+        matchday: 1,
+        gameweek: 26,
+        matches: [
+            ["Team 10", "Team 11", null],
+            ["Team 12", "Team 13", null],
+            ["Team 14", "Team 15", null],
+            ["Team 16", "Team 17", null]
+        ],
+        bye: "Team 18",
+        byePoints: null
+    },
+
+    // MATCHDAY 2 - GW27
+    {
+        matchday: 2,
+        gameweek: 27,
+        matches: [
+            ["Team 10", "Team 13", null],
+            ["Team 11", "Team 15", null],
+            ["Team 12", "Team 17", null],
+            ["Team 16", "Team 18", null]
+        ],
+        bye: "Team 14",
+        byePoints: null
+    },
+
+    // MATCHDAY 3 - GW28
+    {
+        matchday: 3,
+        gameweek: 28,
+        matches: [
+            ["Team 10", "Team 15", null],
+            ["Team 13", "Team 17", null],
+            ["Team 12", "Team 18", null],
+            ["Team 14", "Team 16", null]
+        ],
+        bye: "Team 11",
+        byePoints: null
+    },
+
+    // MATCHDAY 4 - GW29
+    {
+        matchday: 4,
+        gameweek: 29,
+        matches: [
+            ["Team 10", "Team 17", null],
+            ["Team 13", "Team 18", null],
+            ["Team 11", "Team 16", null],
+            ["Team 12", "Team 14", null]
+        ],
+        bye: "Team 15",
+        byePoints: null
+    },
+
+    // MATCHDAY 5 - GW30
+    {
+        matchday: 5,
+        gameweek: 30,
+        matches: [
+            ["Team 17", "Team 18", null],
+            ["Team 15", "Team 16", null],
+            ["Team 13", "Team 14", null],
+            ["Team 11", "Team 12", null]
+        ],
+        bye: "Team 10",
+        byePoints: null
+    },
+
+    // MATCHDAY 6 - GW31
+    {
+        matchday: 6,
+        gameweek: 31,
+        matches: [
+            ["Team 10", "Team 18", null],
+            ["Team 17", "Team 14", null],
+            ["Team 15", "Team 12", null],
+            ["Team 13", "Team 11", null]
+        ],
+        bye: "Team 16",
+        byePoints: null
+    },
+
+    // MATCHDAY 7 - GW32
+    {
+        matchday: 7,
+        gameweek: 32,
+        matches: [
+            ["Team 10", "Team 16", null],
+            ["Team 18", "Team 14", null],
+            ["Team 17", "Team 11", null],
+            ["Team 15", "Team 13", null]
+        ],
+        bye: "Team 12",
+        byePoints: null
+    },
+
+    // MATCHDAY 8 - GW33
+    {
+        matchday: 8,
+        gameweek: 33,
+        matches: [
+            ["Team 10", "Team 14", null],
+            ["Team 16", "Team 12", null],
+            ["Team 18", "Team 11", null],
+            ["Team 17", "Team 15", null]
+        ],
+        bye: "Team 13",
+        byePoints: null
+    },
+
+    // MATCHDAY 9 - GW34
+    {
+        matchday: 9,
+        gameweek: 34,
+        matches: [
+            ["Team 10", "Team 12", null],
+            ["Team 14", "Team 11", null],
+            ["Team 16", "Team 13", null],
+            ["Team 18", "Team 15", null]
+        ],
+        bye: "Team 17",
+        byePoints: null
+    }
+
+];
 
 
+/*
+    GENERATE FIXTURE TABLES
+*/
+
+const container = document.getElementById(
+    "fixtures-container"
+);
+
+fixtures.forEach(round => {
+
+    const section = document.createElement("section");
+    section.className = "matchday";
+
+    const heading = document.createElement("h3");
+
+    heading.textContent =
+        `Beast Europa Conference - Matchday ${round.matchday} (GW${round.gameweek})`;
+
+    section.appendChild(heading);
+
+    const tableContainer = document.createElement("div");
+    tableContainer.className = "table-container";
+
+    const table = document.createElement("table");
+
+    const thead = document.createElement("thead");
+    const headerRow = document.createElement("tr");
+
+    ["Fixture", "Result"].forEach(label => {
+        const th = document.createElement("th");
+        th.textContent = label;
+        headerRow.appendChild(th);
+    });
+
+    thead.appendChild(headerRow);
+    table.appendChild(thead);
+
+    const tbody = document.createElement("tbody");
+
+    round.matches.forEach(match => {
+
+        const row = document.createElement("tr");
+
+        const fixtureCell = document.createElement("td");
+
+        fixtureCell.textContent =
+            `${match[0]} vs ${match[1]}`;
+
+        const resultCell = document.createElement("td");
+
+        if (match[2] !== null && match[2] !== "") {
+            resultCell.textContent = match[2];
+        } else {
+            resultCell.textContent = "TBC";
+            resultCell.className = "pending";
+        }
+
+        row.appendChild(fixtureCell);
+        row.appendChild(resultCell);
+
+        tbody.appendChild(row);
+
+    });
+
+
+    /*
+        REST WEEK
+
+        Points are displayed rather than BYE.
+        These points count towards Total Points.
+    */
+
+    const byeRow = document.createElement("tr");
+    byeRow.className = "bye-row";
+
+    const byeCell = document.createElement("td");
+    byeCell.textContent = `Rest Week - ${round.bye}`;
+
+    const byeResult = document.createElement("td");
+
+    if (
+        typeof round.byePoints === "number" &&
+        Number.isFinite(round.byePoints) &&
+        round.byePoints >= 0
+    ) {
+        byeResult.textContent = `${round.byePoints} pts`;
+    } else {
+        byeResult.textContent = "TBC";
+        byeResult.className = "pending";
+    }
+
+    byeRow.appendChild(byeCell);
+    byeRow.appendChild(byeResult);
+
+    tbody.appendChild(byeRow);
+
+    table.appendChild(tbody);
+    tableContainer.appendChild(table);
+    section.appendChild(tableContainer);
+
+    container.appendChild(section);
+
+});
+
+
+/*
+    CALCULATE TOTAL POINTS
+
+    Includes match points and rest-week points.
+
+    Teams with a rest week receive their
+    gameweek score but no match result.
+*/
+
+function calculateTotalPoints() {
+
+    const totals = {};
+
+    fixtures.forEach(round => {
+
+        round.matches.forEach(match => {
+
+            const teamA = match[0];
+            const teamB = match[1];
+            const result = match[2];
+
+            if (!(teamA in totals)) totals[teamA] = 0;
+            if (!(teamB in totals)) totals[teamB] = 0;
+
+            if (typeof result === "string") {
+
+                const scores = result.match(
+                    /^(\d+)\s*-\s*(\d+)$/
+                );
+
+                if (scores) {
+                    totals[teamA] += Number(scores[1]);
+                    totals[teamB] += Number(scores[2]);
+                }
+            }
+
+        });
+
+        if (!(round.bye in totals)) {
+            totals[round.bye] = 0;
+        }
+
+        if (
+            typeof round.byePoints === "number" &&
+            Number.isFinite(round.byePoints) &&
+            round.byePoints >= 0
+        ) {
+            totals[round.bye] += round.byePoints;
+        }
+
+    });
+
+    return totals;
+}
+
+// Total points are available for future league table use.
+const totalPoints = calculateTotalPoints();
+
+</script>
+
+</body>
+</html>
 
 
 
