@@ -1,201 +1,399 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Fantasy Beast</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      margin: 0;
-      background: #e6f0ff;
-      color: #1a1a1a;
-      line-height: 1.6;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    /* Header with background */
-    header {
-      background: linear-gradient(rgba(0, 31, 63, 0.8), rgba(0, 64, 128, 0.8)),
-        url('images/creature-silhouette.png') center/cover no-repeat;
-      color: white;
-      text-align: center;
-      padding: 30px 15px;
-      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
-    }
+<title>Hall of Fame - Fantasy Beast</title>
+<link rel="stylesheet" href="style.css">
 
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #e6f0ff;
+    color: #1a1a1a;
+    overflow-x: hidden;
+}
+
+header {
+    background: linear-gradient(
+        rgba(0,31,63,0.9),
+        rgba(0,64,128,0.9)
+    );
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.8em;
+}
+
+nav {
+    margin-top: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+nav a {
+    color: #ffcc00;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: white;
+}
+
+main {
+    max-width: 1150px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.intro h2 {
+    color: #004080;
+    font-size: 1.7em;
+}
+
+.intro p {
+    line-height: 1.6;
+}
+
+.section-title {
+    background: #004080;
+    color: white;
+    padding: 13px;
+    text-align: center;
+    border-radius: 6px 6px 0 0;
+    margin: 0;
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    margin-bottom: 30px;
+    -webkit-overflow-scrolling: touch;
+}
+
+table {
+    width: 100%;
+    min-width: 700px;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+thead {
+    background: #003366;
+    color: white;
+}
+
+th, td {
+    padding: 13px 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+tbody tr:nth-child(even) {
+    background: #d6e9ff;
+}
+
+tbody tr:hover {
+    background: #b3d1ff;
+}
+
+.vance-row {
+    background: #fff2b3 !important;
+    font-weight: bold;
+}
+
+.vance-name {
+    color: #996600;
+    font-weight: bold;
+}
+
+.future-row {
+    background: #e2f3e5 !important;
+    font-weight: bold;
+}
+
+.unknown {
+    color: #777;
+    font-style: italic;
+}
+
+.na {
+    color: #888;
+}
+
+footer {
+    background: #001f3f;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+    margin-top: 30px;
+}
+
+@media (max-width: 768px) {
     header h1 {
-      margin: 0;
-      font-size: clamp(1.8rem, 4vw, 3rem);
-      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+        font-size: 1.5em;
     }
 
-    /* Navigation */
     nav {
-      margin-top: 15px;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 10px;
+        gap: 10px;
     }
 
     nav a {
-      color: #ffcc00;
-      text-decoration: none;
-      font-weight: bold;
-      font-size: 1rem;
-      transition: color 0.3s;
-    }
-
-    nav a:hover {
-      color: #ffffff;
-    }
-
-    header img {
-      margin-top: 20px;
-      height: 80px;
-      max-width: 100%;
+        font-size: 0.9em;
     }
 
     main {
-      padding: 20px;
-      max-width: 800px;
-      margin: 0 auto;
-    }
-
-    h1, h2, h5 {
-      margin: 10px 0;
-    }
-
-    ul {
-      list-style-type: square;
-      padding-left: 20px;
-    }
-
-    li {
-      margin-bottom: 8px;
-    }
-
-    /* Tables */
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 20px 0;
-      background: #ffffff;
-      border-radius: 8px;
-      overflow: hidden;
-      box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
-    }
-
-    table thead {
-      background: #004080;
-      color: white;
+        padding: 20px 10px;
     }
 
     th, td {
-      padding: 12px 10px;
-      text-align: left;
-      font-size: 0.95rem;
+        padding: 10px 8px;
+        font-size: 0.85em;
+    }
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 1.3em;
     }
 
-    tbody tr:nth-child(even) {
-      background: #d6e9ff;
+    nav a {
+        font-size: 0.85em;
     }
 
-    tbody tr:hover {
-      background: #b3d1ff;
+    .intro h2 {
+        font-size: 1.4em;
     }
-
-    /* Footer */
-    footer {
-      background: #001f3f;
-      color: white;
-      text-align: center;
-      padding: 15px 10px;
-      font-size: 0.9rem;
-      margin-top: 30px;
-    }
-
-    /* Mobile adjustments */
-    @media (max-width: 600px) {
-      nav a {
-        display: block;
-        width: 100%;
-        text-align: center;
-        padding: 8px 0;
-        background: rgba(255, 255, 255, 0.1);
-        border-radius: 4px;
-      }
-
-      header img {
-        height: 60px;
-      }
-
-      main {
-        padding: 15px;
-      }
-
-      th, td {
-        font-size: 0.85rem;
-        padding: 10px 6px;
-      }
-
-      ul {
-        padding-left: 15px;
-      }
-    }
-  </style>
+}
+</style>
 </head>
+
 <body>
 
-  <header>
-    <div class="header-content">
-      <h1>Fantasy Beast 2026/27</h1>
-      <nav>
+<header>
+    <h1>🏆 Fantasy Beast Hall of Fame 🏆</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
         <a href="tables.html">Tables</a>
         <a href="clfixtures.html">CL Fixtures</a>
         <a href="ecfixtures.html">EC Fixtures</a>
         <a href="Knockout Rounds.html">Knockout Rounds</a>
         <a href="hall-of-fame.html">Hall of Fame</a>
         <a href="wall-of-shame.html">Wall of Shame</a>
-      </nav>
-      <img src="PL.png" alt="Premier League Logo" />
-    </div>
-  </header>
+    </nav>
+</header>
 
-  <main>
+<main>
 
-    <h2><span style="color: red;">Welcome to the second, and probably last, Fantasy Beast European Bonanza! We're back bitches!!</span></h2>
+<div class="intro">
+    <h2>Welcome to the Hall of Fame</h2>
 
-    
+    <p>
+        Celebrating the greatest managers in Fantasy Beast history
+    </p>
 
-    <h1><u>Rules</u></h1>
-    <ul>
-      <li>Competition kicks off GW26</li>
-      <li>Based on your league position at the end of GW19 (equal chip usage)</li>
-      <li>Top 9 go into the Champions League, bottom 9 go into Europa Conference</li>
-      <li>One big group in each comp, play each other once</li>
-      <li>3 points for a win, 1 point for a draw - based on net points that week (after hits)</li>
-      <li>Top 4 qualify to play a two-leg semi-final</li>
-      <li>Teams level on points in group stage decided by total FF points scored over group stage</li>
-      <li>SFs played over GWs 36 & 37</li>
-      <li>Finals on GW38!</li>
-  </ul>
+    <p>
+        <em>
+            A proud celebration of sporting excellence and
+            questionable record keeping 
+        </em>
+    </p>
+</div>
 
-    <h1><u>Prizes</u></h1>
-    <h2><p style="color: orange;">
-      Champions League Winner: £50<br><br>
-      Europa Conference Winner: £30<br><br>
-      Better than a kick in the John Stones!
-    </p></h2>
-  </main>
+<h2 class="section-title">
+    🏆 The Official Roll of Honour
+</h2>
 
-  <footer>
-    <p>&copy; Fantasy Beast League</p>
-  </footer>
+<div class="table-container">
+
+<table class="wall-table">
+
+<thead>
+<tr>
+    <th>Season</th>
+    <th>Main League Winner</th>
+    <th>Champions League Winner</th>
+    <th>Europa League Winner</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr class="future-row">
+    <td>2026/27</td>
+    <td>TBC 👀</td>
+    <td>TBC</td>
+    <td>TBC</td>
+</tr>
+
+<tr class="vance-row">
+    <td>2025/26</td>
+    <td class="vance-name">👑 G Vance 🏆</td>
+    <td>K Forster</td>
+    <td>C O'Hare</td>
+</tr>
+
+<tr class="vance-row">
+    <td>2024/25</td>
+    <td class="vance-name">👑 G Vance 🏆</td>
+    <td class="na">N/A</td>
+    <td class="na">N/A</td>
+</tr>
+
+<tr>
+    <td>2023/24</td>
+    <td class="unknown">Foz 🤷</td>
+    <td class="na">N/A</td>
+    <td class="na">N/A</td>
+</tr>
+
+<tr>
+    <td>2022/23</td>
+    <td class="unknown">Lost to history</td>
+    <td class="na">N/A</td>
+    <td class="na">N/A</td>
+</tr>
+
+<tr>
+    <td>2021/22</td>
+    <td class="unknown">Calvy?</td>
+    <td class="na">N/A</td>
+    <td class="na">N/A</td>
+</tr>
+
+<tr>
+    <td>2020/21</td>
+    <td class="unknown">Records unavailable</td>
+    <td class="na">N/A</td>
+    <td class="na">N/A</td>
+</tr>
+
+<tr>
+    <td>2019/20</td>
+    <td class="unknown">Glenn?</td>
+    <td class="na">N/A</td>
+    <td class="na">N/A</td>
+</tr>
+
+<tr>
+    <td>2018/19</td>
+    <td class="unknown">Jonty?</td>
+    <td class="na">N/A</td>
+    <td class="na">N/A</td>
+</tr>
+
+<tr>
+    <td>2017/18</td>
+    <td class="unknown">Foz?</td>
+    <td class="na">N/A</td>
+    <td class="na">N/A</td>
+</tr>
+
+<tr>
+    <td>2016/17</td>
+    <td class="unknown">Archive missing</td>
+    <td class="na">N/A</td>
+    <td class="na">N/A</td>
+</tr>
+
+<tr>
+    <td>2015/16</td>
+    <td class="unknown">Nobody remembers</td>
+    <td class="na">N/A</td>
+    <td class="na">N/A</td>
+</tr>
+
+<tr>
+    <td>2014/15</td>
+    <td class="unknown">Glenn?</td>
+    <td class="na">N/A</td>
+    <td class="na">N/A</td>
+</tr>
+
+<tr>
+    <td>2013/14</td>
+    <td class="unknown">Possibly Foz</td>
+    <td class="na">N/A</td>
+    <td class="na">N/A</td>
+</tr>
+
+<tr>
+    <td>2012/13</td>
+    <td class="unknown">Pistol?</td>
+    <td class="na">N/A</td>
+    <td class="na">N/A</td>
+</tr>
+
+<tr>
+    <td>2011/12</td>
+    <td class="unknown">Historical mystery</td>
+    <td class="na">N/A</td>
+    <td class="na">N/A</td>
+</tr>
+
+<tr>
+    <td>2010/11</td>
+    <td class="unknown">Wellsy?</td>
+    <td class="na">N/A</td>
+    <td class="na">N/A</td>
+</tr>
+
+<tr>
+    <td>2009/10</td>
+    <td class="unknown">Records destroyed*</td>
+    <td class="na">N/A</td>
+    <td class="na">N/A</td>
+</tr>
+
+<tr>
+    <td>2008/09</td>
+    <td class="unknown">Austy?</td>
+    <td class="na">N/A</td>
+    <td class="na">N/A</td>
+</tr>
+
+<tr>
+    <td>2007/08</td>
+    <td class="unknown">Before reliable history</td>
+    <td class="na">N/A</td>
+    <td class="na">N/A</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Fantasy Beast League</p>
+</footer>
 
 </body>
 </html>
-
-
 
 
