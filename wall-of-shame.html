@@ -140,6 +140,43 @@ tbody tr:hover {
     margin-bottom: 0;
 }
 
+.owed-section {
+    margin: 35px 0;
+}
+
+.owed-section h2 {
+    background: #004080;
+    color: white;
+    padding: 14px;
+    text-align: center;
+    border-radius: 6px 6px 0 0;
+    margin: 0;
+}
+
+.owed-list {
+    background: white;
+    padding: 20px;
+    border-radius: 0 0 6px 6px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.owed-list ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.owed-list li {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    font-weight: bold;
+    text-align: center;
+}
+
+.owed-list li:last-child {
+    border-bottom: none;
+}
+
 .golden-pint {
     background: linear-gradient(
         135deg,
@@ -183,43 +220,6 @@ tbody tr:hover {
 .golden-pint .small-note {
     font-size: 0.85em;
     color: #665522;
-}
-
-.owed-section {
-    margin: 35px 0;
-}
-
-.owed-section h2 {
-    background: #004080;
-    color: white;
-    padding: 14px;
-    text-align: center;
-    border-radius: 6px 6px 0 0;
-    margin: 0;
-}
-
-.owed-list {
-    background: white;
-    padding: 20px;
-    border-radius: 0 0 6px 6px;
-    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
-}
-
-.owed-list ul {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-}
-
-.owed-list li {
-    padding: 12px;
-    border-bottom: 1px solid #ddd;
-    font-weight: bold;
-    text-align: center;
-}
-
-.owed-list li:last-child {
-    border-bottom: none;
 }
 
 footer {
@@ -297,7 +297,6 @@ footer {
     <div class="beer-icon">🍺 🍻 🍺</div>
 </div>
 
-
 <!-- MONTHLY DOWNINGS -->
 
 <h2 class="section-title">
@@ -321,7 +320,6 @@ footer {
 </table>
 
 </div>
-
 
 <!-- RULES -->
 
@@ -349,6 +347,17 @@ footer {
 
 </div>
 
+<!-- DOWNINGS STILL OWED -->
+
+<section class="owed-section">
+
+<h2>🍻 Downings Still Owed</h2>
+
+<div class="owed-list">
+    <ul id="owed-list"></ul>
+</div>
+
+</section>
 
 <!-- GOLDEN PINT -->
 
@@ -387,27 +396,11 @@ footer {
 
 </section>
 
-
-<!-- DOWNINGS STILL OWED -->
-
-<section class="owed-section">
-
-<h2>🍻 Downings Still Owed</h2>
-
-<div class="owed-list">
-
-<ul id="owed-list"></ul>
-
-</div>
-
-</section>
-
 </main>
 
 <footer>
     <p>&copy; 2026 Fantasy Beast League</p>
 </footer>
-
 
 <script>
 
@@ -431,7 +424,6 @@ automatically.
 =========================================
 */
 
-
 /*
 =========================================
 MONTHLY PLAYOFF RESULTS
@@ -447,11 +439,6 @@ manager: "G Vance",
 opponent: "Manager B",
 scoreA: 45,
 scoreB: 60
-
-The page displays:
-
-G Vance vs Manager B
-45 - 60
 
 =========================================
 */
@@ -532,16 +519,12 @@ const monthlyResults = [
 
 ];
 
-
 /*
 =========================================
 DOWNINGS STILL OWED
 =========================================
 
 Add or remove names as required.
-
-The names below are carried forward
-from the previous page.
 
 */
 
@@ -550,7 +533,6 @@ const downingsOwed = [
     "Ridzy",
     "Austy"
 ];
-
 
 /*
 =========================================
@@ -561,7 +543,6 @@ Enter each manager's total FPL points
 for BOTH seasons.
 
 lastSeason = 2025/26 total FPL points
-
 thisSeason = 2026/27 total FPL points
 
 Leave null until confirmed.
@@ -646,7 +627,6 @@ const goldenPintData = [
 
 ];
 
-
 /*
 =========================================
 DISPLAY MONTHLY RESULTS
@@ -711,7 +691,6 @@ function displayMonthlyResults() {
 
 }
 
-
 /*
 =========================================
 DISPLAY DOWNINGS OWED
@@ -738,15 +717,12 @@ function displayDowningsOwed() {
     downingsOwed.forEach(name => {
 
         const item = document.createElement("li");
-
         item.textContent = `🍺 ${name}`;
-
         list.appendChild(item);
 
     });
 
 }
-
 
 /*
 =========================================
@@ -831,7 +807,6 @@ function calculateGoldenPint() {
 
 }
 
-
 /*
 =========================================
 INITIALISE PAGE
@@ -848,10 +823,6 @@ calculateGoldenPint();
 
 </body>
 </html>
-
-
-
-
 
 
 
