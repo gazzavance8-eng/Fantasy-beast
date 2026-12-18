@@ -440,6 +440,12 @@ opponent: "Manager B",
 scoreA: 45,
 scoreB: 60
 
+A pint glass appears beside the manager
+only if scoreA is lower than scoreB.
+
+No pint appears for wins, draws or
+playoffs awaiting results.
+
 =========================================
 */
 
@@ -631,6 +637,14 @@ const goldenPintData = [
 =========================================
 DISPLAY MONTHLY RESULTS
 =========================================
+
+Pint glass only appears beside a manager
+who loses their playoff.
+
+scoreA = Manager En Route to Downsville
+scoreB = Playoff opponent
+
+=========================================
 */
 
 function displayMonthlyResults() {
@@ -650,14 +664,6 @@ function displayMonthlyResults() {
 
         const managerCell = document.createElement("td");
 
-        if (result.manager === "TBC") {
-            managerCell.textContent = "TBC";
-            managerCell.className = "pending";
-        } else {
-            managerCell.textContent =
-                `🍺 ${result.manager}`;
-        }
-
         const scoreCell = document.createElement("td");
 
         const validScores =
@@ -667,6 +673,33 @@ function displayMonthlyResults() {
             Number.isFinite(result.scoreB) &&
             result.scoreA >= 0 &&
             result.scoreB >= 0;
+
+        if (result.manager === "TBC") {
+
+            managerCell.textContent = "TBC";
+            managerCell.className = "pending";
+
+        } else if (
+            validScores &&
+            result.scoreA < result.scoreB
+        ) {
+
+            // Manager lost the playoff.
+            // Display pint glass beside their name.
+
+            managerCell.textContent =
+                `🍺 ${result.manager}`;
+
+        } else {
+
+            // Manager won, drew or has not
+            // played their playoff yet.
+            // No pint glass displayed.
+
+            managerCell.textContent =
+                result.manager;
+
+        }
 
         if (validScores) {
 
@@ -823,18 +856,3 @@ calculateGoldenPint();
 
 </body>
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
